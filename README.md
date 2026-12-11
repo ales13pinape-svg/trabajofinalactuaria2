@@ -56,18 +56,6 @@ Tecnologías y librerías
 - NumPy
 - Matplotlib
 - statsmodels
-Instalación
-Se recomienda utilizar Python 3. Para instalar las dependencias, ejecuta:
-pip install pandas numpy matplotlib statsmodels notebook
-Cómo ejecutar el proyecto
-1. Clona este repositorio:
-   git clone https://github.com/USUARIO/NOMBRE-DEL-REPOSITORIO.git
-2. Entra a la carpeta:
-   cd NOMBRE-DEL-REPOSITORIO
-3. Inicia Jupyter Notebook:
-   jupyter notebook
-4. Abre VIH.ipynb y ejecuta las celdas en orden.
-El notebook también contiene una instrucción para instalar statsmodels desde el propio entorno de Jupyter.
 
 Resultados que genera
 Al ejecutar el notebook se obtienen:
@@ -85,6 +73,5 @@ Consideraciones y limitaciones
 - La evaluación utiliza los últimos tres años disponibles en la serie como prueba.
 - Antes de interpretar o difundir los resultados, es importante documentar la fuente original de los datos y validar las cifras.
 Autoría
-Agrega aquí tu nombre o el equipo responsable del proyecto.
-Licencia
-Este repositorio no especifica actualmente una licencia. Si deseas permitir que otras personas reutilicen el código, agrega un archivo LICENSE con la licencia que elijas.
+Alessandro Perez Piña
+
